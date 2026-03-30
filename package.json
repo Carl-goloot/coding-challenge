@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "TypeScript interview coding challenge",
   "scripts": {
+    "start": "npx tsx index.ts",
     "test": "npx tsx test.ts"
   },
   "devDependencies": {
