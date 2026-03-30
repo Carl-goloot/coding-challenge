@@ -1,0 +1,13 @@
+{
+  "name": "ts-code-review-challenge",
+  "version": "1.0.0",
+  "description": "TypeScript interview coding challenge",
+  "scripts": {
+    "test": "npx tsx test.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "tsx": "^4.7.0",
+    "@types/node": "^20.0.0"
+  }
+}
